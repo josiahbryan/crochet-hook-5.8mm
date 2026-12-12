@@ -1,0 +1,33 @@
+viewer.html inlines these three.js r147 files, unmodified:
+
+  three.min.js       <- https://raw.githubusercontent.com/mrdoob/three.js/r147/build/three.min.js
+                        sha256 f34446bf875b5fb0dcd93819ffe1d9e182d46634ee855f5d904c6c4ac7cdbc95
+  OrbitControls.js   <- .../r147/examples/js/controls/OrbitControls.js
+                        sha256 b4c6e53f98538535b11fd6655627d47fb5877b3ad972568bff0a7026c4b6d5c4
+  STLLoader.js       <- .../r147/examples/js/loaders/STLLoader.js
+                        sha256 cb2e8a38636a690685d583544f2e3375c2f0545c68cd2ab3dfab51cd17f902a9
+
+Upstream LICENSE follows (https://raw.githubusercontent.com/mrdoob/three.js/r147/LICENSE).
+
+----------------------------------------------------------------------------------------------
+The MIT License
+
+Copyright © 2010-2022 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
